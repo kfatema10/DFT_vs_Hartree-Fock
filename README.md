@@ -20,16 +20,10 @@ The workflow implemented in this study follows four primary stages:
 3. Vibrational Frequency & IR Simulation: Harmonic vibrational frequencies and IR intensities were computed on the optimized geometries across tailored basis sets, and molecular structures/normal modes were visualized using Molden.
 4. Validation & Benchmarking: Simulated DFT and HF IR spectra were cross-referenced against published experimental and theoretical literature data to evaluate functional group assignment accuracy.
 
-Repository Structure
-
-Show Code
-Download diagram SVG
-(Update folder names above to match your exact repository layout.)
-
 Software & Tools Used
 
 • Electronic Structure Methods: Hartree-Fock (HF), DFT (B3LYP, B3LYP-D3BJ)
-• Quantum Chemistry Package: [e.g., Gaussian 16 / ORCA / GAMESS — insert software used]
+• Quantum Chemistry Package: Psi4
 • Molecular & Spectral Visualization: Molden
 
 Author
@@ -42,7 +36,7 @@ Email: fatemache10@gmail.com
 Citation
 
 If you use the geometries, data, or workflows from this repository in your research, please cite:
-Fatema, K., et al. (2025). Detection of Tetrachlorobutadiene Isomers Using Density Functional Theory Methods: A Comparative Study of Hartree-Fock and Density Functional Theory Analysis. [Journal Name / JMSM, Volume(Issue), Pages / DOI].
+K. Fatema, “Detection of Tetrachlorobutadiene Isomers Using Density Functional Theory Methods: A Comparative Study of Hartree-Fock and Density Functional Theory Analysis”, J. Mod. Sim. Mater., vol. 7, no. 1, pp. 1–17, Feb. 2025, doi: 10.21467/jmsm.7.1.1-17.
 
 Keywords
 

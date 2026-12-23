@@ -1,0 +1,4 @@
+
+  Memory set to   3.725 GiB by Python driver.
+  Threads set to 4 by Python driver.
+slurmstepd: error: *** JOB 1465075 ON sn099 CANCELLED AT 2024-05-01T19:15:33 DUE TO TIME LIMIT ***
